@@ -153,7 +153,7 @@
   },
   {
     "id": "claw_cyclone",
-    "name": "クロウサイクロン",
+    "name": "クローサイクロン",
     "bp": 2,
     "type": "多段",
     "traits": { "lizard_killer": 4 },
