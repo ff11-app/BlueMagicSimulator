@@ -201,7 +201,7 @@
   },
   {
     "id": "wild_carrot",
-    "name": "ワイルドキャロット",
+    "name": "ワイルドカロット",
     "bp": 3,
     "type": "回復",
     "traits": { "resist_sleep": 4 },
